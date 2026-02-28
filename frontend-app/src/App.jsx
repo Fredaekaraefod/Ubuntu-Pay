@@ -1,6 +1,7 @@
 import React from 'react'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import { AnimatePresence } from 'framer-motion'
+import { Analytics as VercelAnalytics } from '@vercel/analytics/react'
 
 import Landing from './pages/Landing'
 import Login from './pages/Login'
@@ -24,6 +25,7 @@ export default function App() {
                     </Routes>
                 </AnimatePresence>
             </BrowserRouter>
+            <VercelAnalytics />
         </div>
     )
 }
